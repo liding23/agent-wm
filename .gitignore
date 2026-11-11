@@ -1,0 +1,29 @@
+# Credentials and machine-local settings
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Large artifacts and external dependencies
+weights/
+checkpoints/
+cache/
+outputs/
+raw-runs/
+third_party/
+*.mp4
+*.pt
+*.pth
+*.safetensors
+*.tar.gz
+*.zip
