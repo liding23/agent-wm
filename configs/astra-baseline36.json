@@ -1,0 +1,53 @@
+{
+  "experiment_id": "astra-baseline36",
+  "group": "A",
+  "expected_episodes": 36,
+  "repeats_per_task": 4,
+  "expected_successes": 19,
+  "policy": "GPT-Policy",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "medium",
+  "transport": "local Codex bridge",
+  "world_model": null,
+  "layout_scope": "one fixed layout per task; policy repetitions, not independent layouts",
+  "finalized_date": "2026-11-10",
+  "archive_checked_date": "2026-11-11",
+  "tasks": [
+    {
+      "environment": "RoboLab",
+      "task": "comp_ordered_bin_10"
+    },
+    {
+      "environment": "RoboLab",
+      "task": "comp_plate_1"
+    },
+    {
+      "environment": "RoboLab",
+      "task": "comp_route_5"
+    },
+    {
+      "environment": "RobotArena",
+      "task": "scene36_1goal"
+    },
+    {
+      "environment": "RobotArena",
+      "task": "scene45_except_5"
+    },
+    {
+      "environment": "RobotArena",
+      "task": "scene54_revisit_10"
+    },
+    {
+      "environment": "SimplerEnv",
+      "task": "all1_plate"
+    },
+    {
+      "environment": "SimplerEnv",
+      "task": "relay10e"
+    },
+    {
+      "environment": "SimplerEnv",
+      "task": "split5"
+    }
+  ]
+}
