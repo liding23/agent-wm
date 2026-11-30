@@ -4,6 +4,15 @@ import time
 from pathlib import Path
 
 ROOT = Path.cwd()
+LEGACY_PROJECT_ROOT = Path("/nvme01/dingli/agent-wm")
+
+
+def result_path(recorded_path):
+    """Resolve archived 4090 paths inside the current project workspace."""
+    path = Path(recorded_path)
+    if path.is_relative_to(LEGACY_PROJECT_ROOT):
+        return ROOT.parents[2] / path.relative_to(LEGACY_PROJECT_ROOT)
+    return path
 
 
 def read(path, default=None):
@@ -50,7 +59,7 @@ def summarize():
     for r in pending + reused:
         rid = r["run_id"]
         source = r.get("source")
-        path = Path(source or r["result_path"])
+        path = result_path(source or r["result_path"])
         result = read(path)
         parts = rid.split("__")
         item = dict(task=parts[1], group=parts[-1], repeat=int(parts[-2][6:]),
@@ -70,7 +79,7 @@ def summarize():
     c_active = {v["run_id"]:v for v in c_batch.get("active", {}).values()}
     for record in read(ROOT / "alternate-wm-plan.json"):
         item = dict(wm=record["wm"], task=record["task"], repeat=record["repeat"], state=record["status"])
-        path = Path(record["result_path"]) if record.get("result_path") else None
+        path = result_path(record["result_path"]) if record.get("result_path") else None
         if item["wm"] == "cosmos3-nano" and (cosmos / "runs.json").exists():
             rid = f"{record['pair_id']}__repeat{record['repeat']:02}__E"
             path = cosmos / "runs" / rid / "result.json"
