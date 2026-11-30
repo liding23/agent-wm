@@ -2,14 +2,27 @@
 
 ## Server layout
 
-Current project root: `/nvme01/dingli/agent-wm`.
+The current project root is `/share/liujun/dingli/agent-wm` on `a800-tr1`. The 4090 workspace at `/nvme01/dingli/agent-wm` is the historical source of the 2026-11-30 migration.
+
+| Location on a800-tr1 | Contents |
+|---|---|
+| `repo/` | Git checkout of the private project repository |
+| `results/astra-baseline36/` | Audited A baseline with original videos, traces and checksums |
+| `results/astra-long-failures-bcd/` | Organized B/C/D pilot records |
+| `ladder-work/pilot-step5/` | Original C/E and Cosmos3 pilot runs, interrupted attempts and replay audits |
+| `local-artifacts/` | Supplementary analyses and reports from the local workspace |
+| `.migration/` | Transfer checksums, per-file manifests and verification report |
+
+The migration covers code and source snapshots, experiment configurations, simulator assets, logs, reports, videos and trajectories. Model weights, credentials, package caches, virtual environments and upstream Git metadata were excluded. Historical records retain the original paths and run IDs. For archived files with identical content, large files may share an inode on the destination.
+
+The experiment queue was stopped before the migration. Relaunching a batch requires rebuilding its environments, provisioning weights separately, and checking the old absolute paths and GPU assignments on a800-tr1.
 
 | Location relative to root | Role |
 |---|---|
-| ladder-work/ | Benchmark source, simulators, environments, original execution records |
-| cosmos25-work/, cosmos3-work/ | Model-specific source, environments, weights and outputs |
+| ladder-work/ | Benchmark source, simulator assets, build inputs and original execution records |
+| cosmos25-work/, cosmos3-work/ | Model-specific source, configuration and outputs |
 | ctrl-world-work/, jepa-wms-work/, pointworld-work/ | Independent model deployments |
-| shared/ | Shared model assets |
+| shared/ | Shared assets when provisioned |
 | cache/ | Package/download caches |
 | logs/ | Deployment and dependency records |
 | results/astra-baseline36/ | Authoritative organized baseline artifact collection |
@@ -35,4 +48,4 @@ The 36 result-file hashes in this repository link compact records to the origina
 
 ## Storage snapshot: 2026-11-11
 
-Project uses approximately 287 GB; cache uses 102 GB, including roughly 92 GB under cache/uv. The /nvme01 filesystem has about 100 GB free. The /infini-data mount is read-only. Instance-release retention and off-server artifact backup have not been established in this review.
+Project uses approximately 287 GB; cache uses 102 GB, including roughly 92 GB under cache/uv. The /nvme01 filesystem has about 100 GB free. The /infini-data mount is read-only. This snapshot predates the a800-tr1 migration.

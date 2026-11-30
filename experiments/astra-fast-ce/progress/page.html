@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra6 实验进度</title>
+<style>
+:root{font-family:"Inter","PingFang SC",system-ui,sans-serif;color:#192f32;background:#f4f6f4;font-variant-numeric:tabular-nums}*{box-sizing:border-box}body{max-width:1140px;margin:auto;padding:32px 24px 70px}header,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(28px,4vw,43px);letter-spacing:-.045em;margin:0}h2{margin:30px 0 12px;font-size:21px}h3{font-size:17px;margin:7px 0 10px}p{margin:7px 0;color:#48605c}#sync{font-size:14px;color:#235e4d}.warn{color:#984a12!important}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.card,section{background:#fff;border:1px solid #d6dfda;border-radius:12px;padding:18px}.num{font-size:34px;font-weight:650;letter-spacing:-.04em}.sub,small{font-size:13px;color:#566762}.track{height:5px;background:#e0eae4;margin-top:12px;border-radius:6px;overflow:hidden}.fill{height:100%;background:#24755e}.row+.row{border-top:1px solid #e1e9e4;margin-top:12px;padding-top:12px}.wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid #e2e8e4;white-space:nowrap}th{font-weight:520;color:#596e64}tbody tr:last-child td{border:0}.active,.passed{color:#19634c;font-weight:620}.failed{color:#724637}.technical,.missing{color:#a23c23}.muted{color:#768681}#priority{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}a{color:#225d50}footer{margin-top:24px;font-size:13px;color:#566762}code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px}@media(max-width:760px){body{padding:22px 12px}.cards,#priority{grid-template-columns:1fr}.cards{gap:8px}.card{padding:10px 14px}.num{font-size:25px}}
+</style>
+<header><h1>Astra6 实验进度</h1><div id="sync"></div></header><p id="clock"></p>
+<main id="main"></main>
+<script>
+const feed = /*SNAPSHOT*/null;
+const s = feed.snapshot;
+const $ = id => document.getElementById(id);
+const esc = x => String(x ?? '').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+const stateText = {queued:'待跑',active:'运行中',passed:'成功',failed:'失败',technical:'技术中断',missing:'结果缺失'};
+const wmNames={'cosmos3-nano':'Cosmos3-Nano','ctrl-world':'Ctrl-World','jepa-wms-droid':'JEPA-WMs · DROID','pointworld-small-droid':'PointWorld · small-droid'};
+const titles={scene54_revisit_10:'勺子往返',comp_ordered_bin_10:'十件按序入箱'};
+const otherStatus={awaiting_adapter_validation:'待适配验证',queued:'待跑',running:'运行中',active:'运行中',success:'成功',completed:'已结束',technical:'技术中断',failed:'失败',passed:'成功'};
+const done=r=>r.state==='passed'||r.state==='failed';
+const count=(list,test)=>list.filter(test).length;
+const stamp=t=>new Date(t*1000).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false});
+function card(label,n,d,detail){return '<div class="card"><div>'+label+'</div><div class="num">'+n+' <small>/ '+d+' 局</small></div><div class="sub">'+detail+'</div><div class="track"><div class="fill" style="width:'+100*n/Math.max(d,1)+'%"></div></div></div>'}
+function table(headers,rows){return '<div class="wrap"><table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function badge(r){if(!r)return '—';return '<span class="'+esc(r.state)+'">'+esc(stateText[r.state]??r.state)+'</span>'+(r.reused?' <small>历史</small>':'')}
+function render(){
+ if(!s){$('main').textContent='等待首次从 4090 读取进度。';return}
+ const all=s.items, fresh=all.filter(r=>!r.reused), focus=fresh.filter(r=>r.task in titles), alt=s.alternatives;
+ let h='<div class="cards">'+card('C / E 本批补跑',count(fresh,done),fresh.length,'另复用 '+count(all,r=>r.reused&&done(r))+' 局历史结果')+card('两题优先补跑',count(focus,done),focus.length,'包含在本批补跑中')+card('四种替代 WM',count(alt,done),alt.length,'每种模型在两题各跑 4 局')+'</div>';
+ const running=all.concat(alt).filter(r=>r.state==='active');
+ h+='<h2>当前执行</h2><section>';
+ const batchLabels={running:'运行中',completed:'已结束',technical_error:'技术中断',stopped:'已停止'};
+ h+='<div class="sub">C / E + Cosmos 2.5 · '+esc(batchLabels[s.batch]??s.batch)+(s.batch==='running'&&!s.controller_alive?' · 控制进程未运行':'')+' · 本批成功 '+count(fresh,r=>r.state==='passed')+' 局 · 技术中断 '+count(fresh,r=>r.state==='technical')+' 局 · 已归档中断尝试 '+s.retries+' 次</div>';
+ for(const r of running){h+='<h3>'+esc(titles[r.task]??r.task)+' · '+esc(r.group)+' 第 '+r.repeat+' 局</h3><div>已决策 <b>'+r.decisions+'</b> 轮，已执行 <b>'+r.steps+'</b> / '+(r.budget.control_steps??'—')+' 个控制步，已有预测结果的 WM 轮次 <b>'+r.wm_rounds+'</b></div>'+(Array.isArray(r.achieved)?'<p>'+ (r.task==='scene54_revisit_10'?'环境已记分':r.task==='comp_ordered_bin_10'?'轨迹子项（另需核对箱体接触和顺序）':'轨迹子项')+' '+r.achieved.filter(Boolean).length+' / '+r.achieved.length+'</p>':'')+'<p class="sub">'+(r.last_event?'最近轨迹或调用记录 '+stamp(r.last_event):'正在准备环境')+'</p>'}
+ if(!running.length)h+='<p>当前没有执行中的 C / E 局。</p>';
+ h+='</section><h2>优先任务逐局进度</h2><div id="priority">';
+ for(const [task,label] of Object.entries(titles)){const subset=all.filter(r=>r.task===task);h+='<section><h3>'+label+'</h3><div class="sub"><code>'+task+'</code></div>'+table(['重复','C','E + Cosmos 2.5'],[1,2,3,4].map(n=>[n,...['C','E'].map(g=>badge(subset.find(r=>r.repeat===n&&r.group===g)))]))+'</section>'}
+ h+='</div><h2>替代世界模型</h2><section>'+table(['模型','正式局进度','最新阶段'],Object.entries(wmNames).map(([id,label])=>{const a=alt.filter(r=>r.wm===id);const phases=[...new Set(a.map(r=>otherStatus[r.state]??r.state))].join('、');const note=id==='cosmos3-nano'&&s.cosmos3_inputs?' · 已校验 '+s.cosmos3_inputs+' 条候选动作':'';return [label,count(a,done)+' / '+a.length,esc(phases+note)]}))+'<p class="sub">Cosmos 2.5 八卡三候选预检'+(s.cosmos25_ready?'已通过':'待验证')+'。</p></section>';
+ h+='<h2>九题覆盖</h2><section>'+table(['任务','C 已结束','C 成功','E 已结束','E 成功'],[...new Set(all.map(r=>r.task))].map(task=>{let row=[esc(titles[task]??task)];for(const g of ['C','E']){const a=all.filter(r=>r.task===task&&r.group===g);row.push(count(a,done)+' / '+a.length,count(a,r=>r.state==='passed'))}return row}))+'</section><footer>已结束包括环境判定成功和有效策略失败。步数来自环境控制轨迹。所有时间均为北京时间。</footer>';
+ $('main').innerHTML=h;
+}
+function clock(){const age=s?Math.max(0,Math.floor(Date.now()/1000-s.at)):Infinity;const stale=age>90;const offline=!feed.ok||stale;$('sync').className=offline?'warn':'';$('sync').textContent=!feed.ok?'同步失败 · 显示上次记录':stale?'数据已过期':'同步正常';$('clock').textContent=(s?'最后同步 '+stamp(s.at)+' · ':'')+'约每 30 秒更新';}
+render();clock();setInterval(clock,3000);setTimeout(()=>location.reload(),15000);
+</script></html>

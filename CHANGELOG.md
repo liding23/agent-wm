@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 — A800 migration
+
+- Moved the experiment workspace and original evidence to a800-tr1. Recorded the stop state and preserved the project-owned experiment tooling. See [storage notes](docs/STORAGE.md).
+
+## 2026-11-27 — Simplified E pilot
+
+- Started a separate four-episode Astra6 evaluation with optional Cosmos 2.5 prediction. Both suite reset checks passed. Direct and three-proposal branches were checked before launch, including a three-candidate replay across eight GPUs. See [experiment notes](experiments/astra-e4/README.md).
+
 ## 2026-11-11 — Initial private research snapshot
 
 - Created a private repository for ongoing paper-style development.
