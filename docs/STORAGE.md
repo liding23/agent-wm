@@ -44,7 +44,7 @@ Every final episode includes execution_trace.jsonl, decisions.jsonl, astra_calls
 
 Keep project-owned source, reviewed configs, compact per-episode metrics, checksums, summaries and experiment decisions. Keep credentials, model weights, environment directories, caches, raw videos and bulk traces outside Git. New large-artifact releases should have a manifest, checksum and stable download location.
 
-The 36 result-file hashes in this repository link compact records to the original archive. They are not an external backup of the archive.
+The 36 result-file hashes in this repository link compact records to the original archive. The [397-file checksum list](../experiments/astra-baseline36/file-checksums.json) retains destination paths, sizes and hashes from the archived provenance manifest. See the [B/C/D metrics export](../experiments/astra-long-failures-bcd/README.md) and [historical scripts](../experiments/historical-a800/README.md) for other material recovered from A800.
 
 ## Storage snapshot: 2026-11-11
 

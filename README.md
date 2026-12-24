@@ -2,9 +2,9 @@
 
 Research workspace for studying whether action-conditioned world models improve long-horizon robotic agents.
 
-**Status: work in progress · private development · updated 2026-11-11**
+**Status: work in progress · private development · updated 2026-12-24**
 
-This repository tracks experimental evidence, protocol decisions, and implementation releases. The current snapshot contains an audited Astra-only baseline and evaluation utilities. The integrated planning pipeline and a portable installation are still under development. No paper or public release is available yet.
+This repository tracks experimental evidence, protocol decisions, and implementation releases. The current snapshot contains an audited Astra-only baseline, an archived B/C/D follow-up and evaluation utilities. The integrated planning pipeline and a portable installation are still under development. No paper or public release is available yet.
 
 [中文进展](docs/PROGRESS.md) · [Protocol](docs/PROTOCOL.md) · [Results](experiments/astra-baseline36/README.md) · [Reproduction](docs/REPRODUCIBILITY.md) · [Roadmap](ROADMAP.md)
 
@@ -15,11 +15,11 @@ Does predicting candidate action outcomes help a vision-language agent select be
 | Group | Decision process | Evaluation status |
 |---|---|---|
 | A | Original GPT-Policy / Astra, without a world model | 36 episodes completed |
-| B | Generate K candidates; execute the first-ranked proposal | Planned |
-| C | Generate K candidates; Astra reviews without predictions | Planned |
-| D | Generate K candidates; world model predicts; Astra reviews | Planned |
+| B | Generate K candidates; execute the first-ranked proposal | 4/9 failure follow-up runs completed |
+| C | Generate K candidates; Astra reviews without predictions | 4/9 failure follow-up runs completed |
+| D | Generate K candidates; world model predicts; Astra reviews | 4/9 failure follow-up runs completed |
 
-Initial planning settings: K=3 candidates, L=1 tool per prediction, execute one tool and observe again. D−A measures the full intervention; D−C isolates the additional contribution of predictions. These are planned comparisons, with no B/C/D scores yet.
+Initial planning settings: K=3 candidates, L=1 tool per prediction, execute one tool and observe again. D−A measures the full intervention; D−C isolates the additional contribution of predictions. The [archived B/C/D follow-up](experiments/astra-long-failures-bcd/README.md) covers 12 of 27 planned runs on a selected subset of failed A episodes. The full comparison is pending.
 
 ## Verified baseline
 
@@ -70,6 +70,8 @@ The first command recomputes scores and validates the compact records. The secon
 ```text
 docs/                         Progress, protocol, deployment and reproduction notes
 experiments/astra-baseline36/  Compact episode data, result hashes and interpretation
+experiments/astra-long-failures-bcd/  Archived B/C/D follow-up metrics
+experiments/historical-a800/   Recovered experiment preparation and audit scripts
 configs/                      Machine-readable baseline description
 scripts/                      Result summaries and artifact verification
 .github/                      Experiment issue and pull-request templates

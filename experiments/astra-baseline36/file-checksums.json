@@ -1,0 +1,1987 @@
+[
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/astra_calls.jsonl",
+    "bytes": 5733,
+    "sha256": "8e69fd9c2e20980a578ed1e740c459366b88bff2046c702670c0210627630d98"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/decisions.jsonl",
+    "bytes": 16901,
+    "sha256": "57e65261840f5591dea4c55c451893a719b7ddd3a9cfe7a48305b8805a66fba8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/details/effective_config.json",
+    "bytes": 2101,
+    "sha256": "e6363fd4323f4d4183ab9fa902e086bd54f74c7fd457dff42f859a94aa178b74"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/episode.mp4",
+    "bytes": 123413,
+    "sha256": "b7c3d16b6b440297305125e8f715dfb36385b4f36a7e0f589c8c0cdd3e15d6f5"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/execution_trace.jsonl",
+    "bytes": 16781,
+    "sha256": "e429a8ea566d1e56fe56feff8a00d081bc691fcf55914fe963e2a611d2477f3f"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/initial.png",
+    "bytes": 285154,
+    "sha256": "2e14297c461a386fd1c1254f1825eddbe36aa7dea652810142b159ed5b35247d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 1620,
+    "sha256": "91dd200ed24df804b51f6c7aa0c903858e13a07ea5af131357376f56c4acb583"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/details/progress.json",
+    "bytes": 106,
+    "sha256": "2b89fb33e96e5e7f4ac144f1bb84b532796dc7348d8e001a3183f909130a5b74"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-01/result.json",
+    "bytes": 496,
+    "sha256": "3073b16d0c2dd5554b25fd381629a5e6bd9e4f4f5809b16f498e8bb63ee290f9"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/astra_calls.jsonl",
+    "bytes": 5864,
+    "sha256": "832569411f87ea4b968f694d9b630d1414bc83dde442969083eb4f1038be564b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/decisions.jsonl",
+    "bytes": 17098,
+    "sha256": "f85994d6f243ea7784d131252a4957c784778eabe1890b3ee87bfd272127a825"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/details/effective_config.json",
+    "bytes": 2111,
+    "sha256": "03c16426d7a1035d03cbb6a9b55dff2617bdc8d7cb3cd57b1d6ab38223a3b162"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/episode.mp4",
+    "bytes": 116084,
+    "sha256": "8c5b492397c1d4c5080d1a406df30239299d0e6980ebc989f80881ff5eab51a7"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/execution_trace.jsonl",
+    "bytes": 15485,
+    "sha256": "b4715df69fb855223bc5f54cb0b547dffc7d95ecaae498dc0f1e4dd60402915d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/initial.png",
+    "bytes": 285154,
+    "sha256": "2e14297c461a386fd1c1254f1825eddbe36aa7dea652810142b159ed5b35247d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 1620,
+    "sha256": "91dd200ed24df804b51f6c7aa0c903858e13a07ea5af131357376f56c4acb583"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/details/progress.json",
+    "bytes": 106,
+    "sha256": "fd979a5e90b1f9e85491e9791db3474968be488b1c0167c8ca1ea4c7a216a1e1"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-02/result.json",
+    "bytes": 508,
+    "sha256": "ad96d380874b10d7eb003f297a4737c7ff3d7a95c4752c4cd1fa0eceea8c6870"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/astra_calls.jsonl",
+    "bytes": 5850,
+    "sha256": "03f6f42cd8b3db3b34c1a776d67cbb5bad40832d8d69d9c61da072f86179327d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/decisions.jsonl",
+    "bytes": 16987,
+    "sha256": "ee7bd8e8ddf5382cc40d80222ffb7c9322b7536d28f570e85bc75913191ca312"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/details/effective_config.json",
+    "bytes": 2111,
+    "sha256": "87773a0d4e79b414c17504bf61348222469a2e4060f9b7d609928063259ac565"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/episode.mp4",
+    "bytes": 120764,
+    "sha256": "cdc6662cda80136cc566b8a3897bd38c3ff0e64c3d831a01d0b069162b4d8c6f"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/execution_trace.jsonl",
+    "bytes": 16343,
+    "sha256": "d02873ea08df65c9dba15cec1c00b3ee865e1a6555be2a4c350c011e3c8a753d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/initial.png",
+    "bytes": 285154,
+    "sha256": "2e14297c461a386fd1c1254f1825eddbe36aa7dea652810142b159ed5b35247d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 1620,
+    "sha256": "91dd200ed24df804b51f6c7aa0c903858e13a07ea5af131357376f56c4acb583"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/details/progress.json",
+    "bytes": 106,
+    "sha256": "bd8ae16a0f23718edcee8bea981b9f46a59b28b909da12227484588dbeee4867"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-03/result.json",
+    "bytes": 741,
+    "sha256": "771168a84cae988739358ceb6e79c41040f7f39b2a7304786de1e48971d14f9f"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/astra_calls.jsonl",
+    "bytes": 5844,
+    "sha256": "a850bd213c97f90cb7bdc03f09f4ef7a82227c0880f5b1cff94a24c904808021"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/decisions.jsonl",
+    "bytes": 17019,
+    "sha256": "9c88f42232ae5d8396e78820c9a4ca55a799535570920c0b3f2d5e0ed00082d4"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/details/effective_config.json",
+    "bytes": 2111,
+    "sha256": "f970de98ef73b94bd647e17c848ca6a1b02e68e9e71b58e504daeab643ba9ed7"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/episode.mp4",
+    "bytes": 121320,
+    "sha256": "6e97972361309fc56d0a88db337a0f6f5ffcb8cc6d8e4e99cbd8bcc8764b6c69"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/execution_trace.jsonl",
+    "bytes": 16781,
+    "sha256": "678b2ef84d81a074cd983650ce7d1c1096365ac44fb5295d805fdfd667e2c7c1"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/initial.png",
+    "bytes": 285154,
+    "sha256": "2e14297c461a386fd1c1254f1825eddbe36aa7dea652810142b159ed5b35247d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 1620,
+    "sha256": "91dd200ed24df804b51f6c7aa0c903858e13a07ea5af131357376f56c4acb583"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/details/progress.json",
+    "bytes": 106,
+    "sha256": "af59d7e5775facccc8b86c147b3f15442e5b0477f0edcf1a7e5a38ce5edbc9ac"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/all1_plate/repeat-04/result.json",
+    "bytes": 741,
+    "sha256": "5f0cc266a471789c7ce98925d05fbcb230b48c1a1b7511ea2eeb4183b01e309c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/astra_calls.jsonl",
+    "bytes": 89200,
+    "sha256": "28655ef10233356c776d19d63d6ab7c76bf805961b3bf4d76fb4d16288cf45e3"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/decisions.jsonl",
+    "bytes": 302603,
+    "sha256": "6e70cf66f7f51e15e0d84dd2d8a74dc7b1830db75807c2b5384d5a20ce5b4877"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/details/effective_config.json",
+    "bytes": 2209,
+    "sha256": "6bc67d135bd3ecbdd3fdfd7757c499e38a994918183011c3becbf33339324a04"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/episode.mp4",
+    "bytes": 1029822,
+    "sha256": "3d9bf368d954f17766560edf22b293704ee4e1edcd34dccff43d44bf9cf3a5fb"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/execution_trace.jsonl",
+    "bytes": 227432,
+    "sha256": "4ea16cc99d879649c1fae14bfee69fc902ec80d87967a069a50f9ab15e65e6c3"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/initial.png",
+    "bytes": 309490,
+    "sha256": "f164168991223807ceba796fe33ca8e060f85845f9200480fea90542ef24218b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 3356,
+    "sha256": "04746be61b5b7b8c9aaac2f835b4c41502017186d72eacba0365af229e966062"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/details/progress.json",
+    "bytes": 104,
+    "sha256": "345e9493771c99103796b7daf0abf1970d96e3cd07426b5fbf0a7aaa7a76415d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-01/result.json",
+    "bytes": 791,
+    "sha256": "57299dabb54524472599f19ee05f4bbafdcba43d69f753585f4cef766984b254"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/astra_calls.jsonl",
+    "bytes": 41988,
+    "sha256": "f8167f86e0fcdca4724b02bc9feabd94be65cb95bbdc3c99fa88652fe839ddbf"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/decisions.jsonl",
+    "bytes": 140953,
+    "sha256": "8adef1304fcd8bc7bff94a62f9011a41b3a17b52e917cfeeb546ff8be17fc869"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/details/effective_config.json",
+    "bytes": 2209,
+    "sha256": "5a2a42a2a126faf8914181554665cc2f628893010ec8be865b967a3055d49c3f"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/episode.mp4",
+    "bytes": 827121,
+    "sha256": "25e7427bb2cfe631e481ccded01b3bec2a709bc6c8c958cf746ef5bbe8492206"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/execution_trace.jsonl",
+    "bytes": 134230,
+    "sha256": "4029fbc49f44738770467b931029140a91766bf751bf1775d303e3b4c093b1fb"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/initial.png",
+    "bytes": 309490,
+    "sha256": "f164168991223807ceba796fe33ca8e060f85845f9200480fea90542ef24218b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 3356,
+    "sha256": "04746be61b5b7b8c9aaac2f835b4c41502017186d72eacba0365af229e966062"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/details/progress.json",
+    "bytes": 102,
+    "sha256": "771b774b727adc75f625ef24719335cc626aba66adb3fd924c68b3f959cd007b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-02/result.json",
+    "bytes": 774,
+    "sha256": "11ba10db55ee5cc7a2e0aa52cbd14d458cf3635f1b77f1b27be4d256c93a3f64"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/astra_calls.jsonl",
+    "bytes": 47665,
+    "sha256": "371ea3c4d67c5bcf388d508d39b0395a2e050e916b9e3c8384e80c6be5b8fffc"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/decisions.jsonl",
+    "bytes": 153824,
+    "sha256": "d26dee6449bcb1841265d4385f8353c42f5a3f6d9ff4311c53c8c481e3621224"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/details/effective_config.json",
+    "bytes": 2209,
+    "sha256": "3f04dfcf6d51837e747b696f819eccebb6db454b411ca37837c90ca298060a8e"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/episode.mp4",
+    "bytes": 866165,
+    "sha256": "a021b77d495af06bdd553895234fb9eb1cfc12c8d98c0eb04d892fa0a819a67d"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/execution_trace.jsonl",
+    "bytes": 139844,
+    "sha256": "6113c48ede08c5d9f3bcbc5853b58be65de4069b33775835684b31483d171ee7"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/initial.png",
+    "bytes": 309490,
+    "sha256": "f164168991223807ceba796fe33ca8e060f85845f9200480fea90542ef24218b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 3356,
+    "sha256": "04746be61b5b7b8c9aaac2f835b4c41502017186d72eacba0365af229e966062"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/details/progress.json",
+    "bytes": 103,
+    "sha256": "df77283a93c8308d255cad70fca4ab502e361ebbec938983362073e8e52dc8a1"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-03/result.json",
+    "bytes": 775,
+    "sha256": "48ed7c3cad5daeaedce99ae7851920be3f9cb37ff6f4bc44f22439c9e249c862"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/astra_calls.jsonl",
+    "bytes": 53958,
+    "sha256": "e28ca9a06359cdc72f3a176372cec2ce14aaf07cf30367c582014e74c4f8c3f1"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/decisions.jsonl",
+    "bytes": 180599,
+    "sha256": "684889b40e445afee87829ca8d0e277c23e00ad95d09d184d006c776fab65bfa"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/details/effective_config.json",
+    "bytes": 2209,
+    "sha256": "ce13e8bf572555d842821d00f4a64a23bf42d7a3b957e1cca42f08d3fdfae6a4"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/episode.mp4",
+    "bytes": 926267,
+    "sha256": "18641883387be0e8703c4d0e03e5964b2bfb503817c85f62fa97ed9d48072e2c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/execution_trace.jsonl",
+    "bytes": 159208,
+    "sha256": "60d223fc4a8393e521ffdab8245be40115fe64c08b124e3a6200cd3bc250c2f8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/initial.png",
+    "bytes": 309490,
+    "sha256": "f164168991223807ceba796fe33ca8e060f85845f9200480fea90542ef24218b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 3356,
+    "sha256": "04746be61b5b7b8c9aaac2f835b4c41502017186d72eacba0365af229e966062"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/details/progress.json",
+    "bytes": 103,
+    "sha256": "62f1463cfaa6c1d4416a06ee6d710a527758ffe4d06ebfae226d053118d2d79e"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/split5/repeat-04/result.json",
+    "bytes": 773,
+    "sha256": "cf250237a90b5f9728976b266aac04bcfe618d56776a40cd31e58ecc5c1f6a9f"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/astra_calls.jsonl",
+    "bytes": 95050,
+    "sha256": "5c368bab76b5c439954e11055daab52259ffb6a9b8492bcc298279e201d3f493"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/decisions.jsonl",
+    "bytes": 321206,
+    "sha256": "49078664d697965af95e7e0f0c67dc0d137aa10796fd3f7d1d0035aa2a55bffc"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/details/effective_config.json",
+    "bytes": 2470,
+    "sha256": "bb38b8f8f4547a907561be3f7a95effd007eaee3b0707c1ec3b3ec6a35673207"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/episode.mp4",
+    "bytes": 1301890,
+    "sha256": "81119de52aed37b51866a2e0437bf3fa92686abbc994f9bccc1d15b257a920e5"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/execution_trace.jsonl",
+    "bytes": 275395,
+    "sha256": "1715d2eb346821f5188536f2db81930ca242247ba5cdbfa9986839f8376b0992"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/initial.png",
+    "bytes": 318638,
+    "sha256": "5aeb1cfd06881ce3373d4c8f23ed2310202f44eae51563b9f129941c7457db79"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 2651,
+    "sha256": "f695c07b685e96f07c35c962337207b6670a3d93fff2620ba3e67df6563a4d8c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/details/progress.json",
+    "bytes": 104,
+    "sha256": "ed4d1a406f3726a18cf3f114cee43067642c9848c411d3b3fe7332d83cc152e9"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-01/result.json",
+    "bytes": 831,
+    "sha256": "44400906e01bf2693cf5abf891de4300915e9d7283946914b91231dd7e268bab"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/astra_calls.jsonl",
+    "bytes": 169558,
+    "sha256": "d2ed4ec92be0edbe3ca3c4567c721e80c6ca45c80bea537dced823a1b2fa7152"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/decisions.jsonl",
+    "bytes": 598085,
+    "sha256": "ee2f32ef2e57dc799ebcf72d8f79f7932ae76eff9d0a617616031e68dd18afb2"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/details/effective_config.json",
+    "bytes": 2470,
+    "sha256": "c7c22db72608df137404949a43213287f3c444d89d2a702f4594e9611faa35f2"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/episode.mp4",
+    "bytes": 2433336,
+    "sha256": "eb42f3f3fac985eb0bfde66a075f351215aadd52313de71be5e826e5cb01d7b4"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/execution_trace.jsonl",
+    "bytes": 485282,
+    "sha256": "baa9a29354ca3e51346a93a60e93e3859a912d4dbbd3ab957623a8e3df0a8284"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/initial.png",
+    "bytes": 318638,
+    "sha256": "5aeb1cfd06881ce3373d4c8f23ed2310202f44eae51563b9f129941c7457db79"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 2651,
+    "sha256": "f695c07b685e96f07c35c962337207b6670a3d93fff2620ba3e67df6563a4d8c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/details/progress.json",
+    "bytes": 108,
+    "sha256": "af89c69660e2021934b0d2b2b658cf2ce80040dc36efa1eca50241fa536b0560"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-02/result.json",
+    "bytes": 850,
+    "sha256": "e09786263d3f97e69958cc2006fbf8f0b8195497473ea26cd676ba0454d4bb48"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/astra_calls.jsonl",
+    "bytes": 93057,
+    "sha256": "9cbcfdbcc79c894a963ab47b71a126d90d4345ca2e4cb3488063db1ecc2cc77b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/decisions.jsonl",
+    "bytes": 314268,
+    "sha256": "fc761a8f9b374c50ddff63f2a0c241b05da866fa6a46bd3fba403ecdfa095b0c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/details/effective_config.json",
+    "bytes": 2470,
+    "sha256": "45bdc013f491651056c908e645f6aeef507cdff380f4705817a3ff9af8bfc757"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/episode.mp4",
+    "bytes": 1315850,
+    "sha256": "f871d13bdaedfe3679a7eca4a7b9aa6692bd72505fee28fe478fd6231be39267"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/execution_trace.jsonl",
+    "bytes": 288832,
+    "sha256": "68820ada09e62467fd1437546909bfa02b4492c5f120b590914187e6d39d2d5b"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/initial.png",
+    "bytes": 318638,
+    "sha256": "5aeb1cfd06881ce3373d4c8f23ed2310202f44eae51563b9f129941c7457db79"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 2651,
+    "sha256": "f695c07b685e96f07c35c962337207b6670a3d93fff2620ba3e67df6563a4d8c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/details/progress.json",
+    "bytes": 105,
+    "sha256": "4c39c3ac1eedf35c55857f5a72577638a30afbe817e695caea8c842977e719be"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-03/result.json",
+    "bytes": 830,
+    "sha256": "f10e97a1167c5c6c46398fc2731295be85d243b872662868749a33ae032c46e2"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/astra_calls.jsonl",
+    "bytes": 114683,
+    "sha256": "7b5cb7493dbdc0b4bdbe23fba856cab6e866463302549405b650dff847417511"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/decisions.jsonl",
+    "bytes": 404034,
+    "sha256": "d50d7766242957b903f848c5e71ef27780557d43c47254f146da0629984000c5"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/details/effective_config.json",
+    "bytes": 2470,
+    "sha256": "c7fd400aa509b6f38cf72d6f36bdfc853bbd37b2148bfa4b5c626785649dcf29"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/episode.mp4",
+    "bytes": 1393738,
+    "sha256": "7db0d2fd333414b38bced3f9d36d2188f48fe2a130556ffa3799f93af6711c66"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/execution_trace.jsonl",
+    "bytes": 330498,
+    "sha256": "99a2ecf5d005018e6a12764f6edf66726d2e14dd37bf21e90466982801817901"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/initial.png",
+    "bytes": 318638,
+    "sha256": "5aeb1cfd06881ce3373d4c8f23ed2310202f44eae51563b9f129941c7457db79"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 2651,
+    "sha256": "f695c07b685e96f07c35c962337207b6670a3d93fff2620ba3e67df6563a4d8c"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/details/progress.json",
+    "bytes": 106,
+    "sha256": "6e8429ce500f2af82259fc244190305b18eb7a61f2cfa70b8367323d3a442832"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/SimplerEnv/relay10e/repeat-04/result.json",
+    "bytes": 831,
+    "sha256": "d14c59fab402a3f1f23e433c802f1d248d1e47f456187f9aa7d58a6e699ddd0b"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/astra_calls.jsonl",
+    "bytes": 25458,
+    "sha256": "3d47513c70384f8657784b1fd7efe4de93032a6cc4fc65bd4c55b7032243e7a3"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/decisions.jsonl",
+    "bytes": 83707,
+    "sha256": "91c13c3f5c47d98eefa86fbbc783896d2dfed1a6b8795f6825a556e674eeef1b"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/details/effective_config.json",
+    "bytes": 2754,
+    "sha256": "a6de4402b431edf6a64f75df9bf93ca70d5b78df9c3e4bbabf6dba5173b133d2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/episode.mp4",
+    "bytes": 334251,
+    "sha256": "24238d5d9877f79b5f9ea8b9c5d02049363058dcd998966da0cebb0e1fa3ee48"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/execution_trace.jsonl",
+    "bytes": 38385,
+    "sha256": "e2485b26a9a18b2bf51103a0a274e2e0550d600b91bcaf2c7501e4cee0f8b16f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/initial.png",
+    "bytes": 440911,
+    "sha256": "8bad8eb96e8a69e3efdc3446f0f039ab9fe90fe0abb80f74d3dcdf16b59ef7a5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 3582,
+    "sha256": "9dcf16f91378e1ff5a11dff6560b9b5e4e54e922c4c67cf24877536e254d565c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/details/progress.json",
+    "bytes": 111,
+    "sha256": "514c436572b7cc107bdc123b8a38e2300a2bc5bcf67dff5a94ea36953c787215"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-01/result.json",
+    "bytes": 665,
+    "sha256": "a2ef781ea23a13c5bf84459610a2a6cadeba885245151a595f4e80bbea52daaa"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/astra_calls.jsonl",
+    "bytes": 10877,
+    "sha256": "85aa29c937602835999ee9b756e607ca71af1aad370d7e413b01a6dad8dd8b9c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/decisions.jsonl",
+    "bytes": 34207,
+    "sha256": "c970c62dcce095f90cbc3ef7963570800db2390f39cb5cf358362339ef978f04"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/details/effective_config.json",
+    "bytes": 2754,
+    "sha256": "16eca5100c68cc9a4dc969f632fcb2f73a6416918874c69b7e61921fb31d8aab"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/episode.mp4",
+    "bytes": 181860,
+    "sha256": "e8a6a8d84cfc38ad156ad86f78c689fef5b90213aadc9498c3de543cf1bb65ba"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/execution_trace.jsonl",
+    "bytes": 19143,
+    "sha256": "a5168ec4eda938cb000ebb435bcdc43483604864c17c31590e8cfb629278d521"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/initial.png",
+    "bytes": 440911,
+    "sha256": "8bad8eb96e8a69e3efdc3446f0f039ab9fe90fe0abb80f74d3dcdf16b59ef7a5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 3582,
+    "sha256": "9dcf16f91378e1ff5a11dff6560b9b5e4e54e922c4c67cf24877536e254d565c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/details/progress.json",
+    "bytes": 109,
+    "sha256": "4e1b261b92e4e477d8cb8ce4dd058d510df618d950bcc9ecc24052d29b99cd79"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-02/result.json",
+    "bytes": 647,
+    "sha256": "54634fd6ac81137bbbeffd5d7b52c68a4e43ab5ef93ffe10ef5c17a7ce9641b2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/astra_calls.jsonl",
+    "bytes": 10903,
+    "sha256": "0934e3394b8ea7dd063b0847293c483643e3286cabde9a3919e29b8f248a5df6"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/decisions.jsonl",
+    "bytes": 33804,
+    "sha256": "f57172a21db98e96cdc5f9a3675881f927535db80f860f00ee82293d74f4213f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/details/effective_config.json",
+    "bytes": 2754,
+    "sha256": "9c10fc3a7743659c6da3ba5e97e58e3fe0afcc28b1ad7dc9493fdb16e756f315"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/episode.mp4",
+    "bytes": 200727,
+    "sha256": "b0c678c2a9bd73f055a7b8fd25356bc1835a2086c2552f7e5ac164408699f090"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/execution_trace.jsonl",
+    "bytes": 22538,
+    "sha256": "a13010d6ec0bdebeaa0a750e68f72f9fb1917a3c7259fcd5c497ac11d90a41e2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/initial.png",
+    "bytes": 440911,
+    "sha256": "8bad8eb96e8a69e3efdc3446f0f039ab9fe90fe0abb80f74d3dcdf16b59ef7a5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 3582,
+    "sha256": "9dcf16f91378e1ff5a11dff6560b9b5e4e54e922c4c67cf24877536e254d565c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/details/progress.json",
+    "bytes": 109,
+    "sha256": "51408e9896173eebdc285513a2081369648999e73eb6631e02a75ede7d6cf1f9"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-03/result.json",
+    "bytes": 647,
+    "sha256": "e02aa3d2a30d72c24be75f9ea3701e1212a01e67f47872e696a7316ee7dac92e"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/astra_calls.jsonl",
+    "bytes": 10699,
+    "sha256": "e2a4efd9b8314085db81fe7ebf7bc3f5907f2bd223a53fb16a578bdc75a532e2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/decisions.jsonl",
+    "bytes": 33052,
+    "sha256": "adb30ebd5a47c095b62e2b46a03e4f351c50e3b66b4b0c257a7159549e678371"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/details/effective_config.json",
+    "bytes": 2754,
+    "sha256": "c0ae522b3e971803eeb1e5f35d2c0c29ee7f5e1b1ee1ef63dcca6c37b905885a"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/episode.mp4",
+    "bytes": 191865,
+    "sha256": "f0fa7269cd36216a9dcaf3f2fd41dff8cbc6e2c4fdff5cb6164de2477299c517"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/execution_trace.jsonl",
+    "bytes": 19582,
+    "sha256": "29b41ba1fedfb2dd9c9b5807160075252ce3bb50480532bd53832916981e8d24"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/initial.png",
+    "bytes": 440911,
+    "sha256": "8bad8eb96e8a69e3efdc3446f0f039ab9fe90fe0abb80f74d3dcdf16b59ef7a5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 3582,
+    "sha256": "9dcf16f91378e1ff5a11dff6560b9b5e4e54e922c4c67cf24877536e254d565c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/details/progress.json",
+    "bytes": 110,
+    "sha256": "ce9850fdd468a9ea853e8ee75beaed08a5240b4a826031dea271ea61fb4e8520"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene36_1goal/repeat-04/result.json",
+    "bytes": 646,
+    "sha256": "be3a33a8fbdfd9e70a556aa8d924c7c7c94b69a05c64eef1cf8dbf511fe54208"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/astra_calls.jsonl",
+    "bytes": 106373,
+    "sha256": "5ce7e160fa97257ff94ecd3819e32dd5c7b25c447c23959674fd65ef2d04b5f7"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/decisions.jsonl",
+    "bytes": 352453,
+    "sha256": "63a9f3cd3fcbe740b7753e29ba104a2f8381eea561f5ca50c12ae406dc01c434"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/details/effective_config.json",
+    "bytes": 2843,
+    "sha256": "7ac7fed85fb2cde68568a29ae3b9b2de63d6035d19ba0bbdfd89ca239af35e85"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/episode.mp4",
+    "bytes": 2805641,
+    "sha256": "8c408d818aaa4b1dd911229ecc569f998154788264fe944430e06520c9e5e3e4"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/execution_trace.jsonl",
+    "bytes": 223304,
+    "sha256": "38f8b49ba5d80f4eb49b5e177c0591fad5fc95774ab2764313673a73f9b65071"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/initial.png",
+    "bytes": 622057,
+    "sha256": "43e5507f13189df11e0f52ea8352d490d1b193eca1b787c47571bed225c13d93"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 10162,
+    "sha256": "b01dbb58752fcd5cc8c5faac800f36e19995a22f878807cd41a9dee4e0ef6b42"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/details/progress.json",
+    "bytes": 115,
+    "sha256": "de186f4576ae51085973b00a46a7d1fbb08b4e3a9a52c39e87dd6d1aba81e677"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-01/result.json",
+    "bytes": 707,
+    "sha256": "071593a86f9a8c19c9d7e37239a6ce1e964942b3c22ffaaa7d205168f41bbdcd"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/astra_calls.jsonl",
+    "bytes": 103786,
+    "sha256": "5bc4b73b389a34191ea6623c589968d70b5acab90ff687807a7faa9330ecd031"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/decisions.jsonl",
+    "bytes": 346390,
+    "sha256": "8a03af6c93a5d4069bf112237c9185fdd0ca630ee989b136400734777bf99ede"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/details/effective_config.json",
+    "bytes": 2843,
+    "sha256": "53fb199913891903f2307a28595c0dc0cdc07b338193c61a6f7a30b826bf5e4c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/episode.mp4",
+    "bytes": 2783163,
+    "sha256": "16256eab23e7791fc1658f1d7d248f4cd5b0b0ec7aaf3afdacfd3be57b2a0cb5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/execution_trace.jsonl",
+    "bytes": 223998,
+    "sha256": "82aaece998ed9f85168f0e13bc15c1be5cdf34103ccba77d954d60ca0f92a9a2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/initial.png",
+    "bytes": 622057,
+    "sha256": "43e5507f13189df11e0f52ea8352d490d1b193eca1b787c47571bed225c13d93"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 10162,
+    "sha256": "b01dbb58752fcd5cc8c5faac800f36e19995a22f878807cd41a9dee4e0ef6b42"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/details/progress.json",
+    "bytes": 114,
+    "sha256": "231495a47c3c1c57e50aa01130740d2873070c836bc3eeb0b449df7c33eabfbb"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-02/result.json",
+    "bytes": 710,
+    "sha256": "c4d65b82e081f0ee9b0242cdcddab6906bd3d4be525f4d49971a8d503c645fb6"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/astra_calls.jsonl",
+    "bytes": 64423,
+    "sha256": "5464ba68bb20c3b6f2ed86475b4648a681a13ddc9d1b6e3307eb5a9c1b273ee8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/decisions.jsonl",
+    "bytes": 210393,
+    "sha256": "ef2048f3d3d9265b1a1658621af9d41e514694b74ecf0ece3c43d58a223a05f4"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/details/effective_config.json",
+    "bytes": 2843,
+    "sha256": "a6bbff501b2e568d07ead9b217aa6287b7fefc52350ab1acdeb45978c635534b"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/episode.mp4",
+    "bytes": 2057826,
+    "sha256": "6119182f4624c7a913ef6cc15b92369857f2514025db978f6867ef0ec1538d3d"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/execution_trace.jsonl",
+    "bytes": 153846,
+    "sha256": "41633e512080564c4933fc1de7a0788b26f4485d0c2a990a48851cad10e8c4c5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/initial.png",
+    "bytes": 622057,
+    "sha256": "43e5507f13189df11e0f52ea8352d490d1b193eca1b787c47571bed225c13d93"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 10162,
+    "sha256": "b01dbb58752fcd5cc8c5faac800f36e19995a22f878807cd41a9dee4e0ef6b42"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/details/progress.json",
+    "bytes": 113,
+    "sha256": "607361f4572ba2e5883cafe64cef75d697eec72879485c8db66ea19aa707cc8a"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-03/result.json",
+    "bytes": 693,
+    "sha256": "5988b14ea063986dca026e98fff9baed4b11a7b3d2e36ee741330a480d03029c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/astra_calls.jsonl",
+    "bytes": 98894,
+    "sha256": "7a7b2d53859e7c0fa254fac0c75833810541e929c5d36409bf2d472096030fd1"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/decisions.jsonl",
+    "bytes": 328062,
+    "sha256": "488a594b3291eca5f37e620410bc493f74defd9b04cc6b91c73f107f2df1642f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/details/effective_config.json",
+    "bytes": 2843,
+    "sha256": "4243bf0ce85b4ded4ce1d40f50f8e1eb370f596b77ee5622ff5dbb80e24e1dc4"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/episode.mp4",
+    "bytes": 2456872,
+    "sha256": "d27354447e5153fbd6803c667858061867c4c350854a9a831dd0a38cae3a797e"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/execution_trace.jsonl",
+    "bytes": 208331,
+    "sha256": "bc36a2aadf711ca976b6ea5e1fba819705c696ed441f2a99028635144d779507"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/initial.png",
+    "bytes": 622057,
+    "sha256": "43e5507f13189df11e0f52ea8352d490d1b193eca1b787c47571bed225c13d93"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 10162,
+    "sha256": "b01dbb58752fcd5cc8c5faac800f36e19995a22f878807cd41a9dee4e0ef6b42"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/details/progress.json",
+    "bytes": 115,
+    "sha256": "6ede6e8f2884b9211ad40126a364e9547439c76bebb22dc1861cd4996c33cd15"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene45_except_5/repeat-04/result.json",
+    "bytes": 706,
+    "sha256": "62e35cb07f6c552bded6f90a463678e4ed02957cf0d1b1479be4710928ba321f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/astra_calls.jsonl",
+    "bytes": 83501,
+    "sha256": "af578e0e94b03f437c3b43ea10285b3b89c54fb393aa7d6014352b0e35fd2290"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/decisions.jsonl",
+    "bytes": 285035,
+    "sha256": "ef011fcd0c35892519119bb436eb4ab274d8e77e0f623a93e5a77c00f56c4fe5"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/details/effective_config.json",
+    "bytes": 3110,
+    "sha256": "1a4d64ca6f5c50675258d8d88847de0c317d1e68340e05743466a017ae037b16"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/episode.mp4",
+    "bytes": 1248874,
+    "sha256": "7f58c085479d7fbeb90eb025636bc23a7a7001a47271c730d1258014c948235f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/execution_trace.jsonl",
+    "bytes": 166257,
+    "sha256": "8977f18f1b670588fd64457f5bcf6cd193d7b0e479319ef5898210cf67486160"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/initial.png",
+    "bytes": 548681,
+    "sha256": "ee66aa8c2fb561ebe7a891af799f73c701a893990451b5e392bd66383d6e1214"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 12648,
+    "sha256": "b71de69a2f3c9dda6b95b0ea186a1c3275700f4a27a9ebca8229cd568d69349f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/details/progress.json",
+    "bytes": 116,
+    "sha256": "87e0a6866a1c9568509f758feec449e881011a0c58fb624dad5d3474c64c97e2"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-01/result.json",
+    "bytes": 770,
+    "sha256": "d543362b6c931a2adc348b2fb2c92873f0763c1eaf38c18d138895306d09bb25"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/astra_calls.jsonl",
+    "bytes": 100025,
+    "sha256": "7241c92c86dcf95c2ee47f45ac924a6a55a3976f76e9999adc9b386bd88e685c"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/decisions.jsonl",
+    "bytes": 350788,
+    "sha256": "998377c94c7fa8c8494bbd25ee5b885f110b3814288cfb09d077436891826ba3"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/details/effective_config.json",
+    "bytes": 3110,
+    "sha256": "250140f8a75bbc3bb415c31bc68ba9ccac02861ee1d54d649fc204c1b10a6c2a"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/episode.mp4",
+    "bytes": 1518801,
+    "sha256": "3674880461e27fccad37e59b3f583b0bcb21222141629072d6db8af7566c05d3"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/execution_trace.jsonl",
+    "bytes": 224374,
+    "sha256": "66006ad92825e9d034c1cc197003219fac436275d8458d145d2a438e9596f663"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/initial.png",
+    "bytes": 548681,
+    "sha256": "ee66aa8c2fb561ebe7a891af799f73c701a893990451b5e392bd66383d6e1214"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 12648,
+    "sha256": "b71de69a2f3c9dda6b95b0ea186a1c3275700f4a27a9ebca8229cd568d69349f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/details/progress.json",
+    "bytes": 117,
+    "sha256": "a1e5e5b8f3c16a98900757da0aeee65b27b4ac864e39abb588fc5ef398016b02"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-02/result.json",
+    "bytes": 769,
+    "sha256": "ede18b7cd3ce825e26a7cad619d2c22c82070b76566fa15699194b6c56571ce3"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/astra_calls.jsonl",
+    "bytes": 106785,
+    "sha256": "c7aeb2423edc645a30c2c50aad1e7567eef2425c2ec640ac6fb2672227694a6a"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/decisions.jsonl",
+    "bytes": 373812,
+    "sha256": "e7851a505e40f54389e329b76d11a2e59694ea04f17a93c58f5b0863972530ba"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/details/effective_config.json",
+    "bytes": 3110,
+    "sha256": "1fe9570f255f6be420f15e585971e7437b3863298b0918543e6fa5cb858c8328"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/episode.mp4",
+    "bytes": 1414097,
+    "sha256": "27bee6d96ab5f6144a79d4d05b9551d70232cbf7748d2909bea5e8ee32f23f0b"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/execution_trace.jsonl",
+    "bytes": 225113,
+    "sha256": "7c19364745d7e956cdfbb8b003b597aa6aa2031c0ef9f19317e617da8f014e74"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/initial.png",
+    "bytes": 548681,
+    "sha256": "ee66aa8c2fb561ebe7a891af799f73c701a893990451b5e392bd66383d6e1214"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 12648,
+    "sha256": "b71de69a2f3c9dda6b95b0ea186a1c3275700f4a27a9ebca8229cd568d69349f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/details/progress.json",
+    "bytes": 117,
+    "sha256": "bf2b6d25a697e5dc0dc529a7ea731f7d678b78f924c88c66945b50fc17bd01b4"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-03/result.json",
+    "bytes": 770,
+    "sha256": "a040d6b849a91c65a6c66f57f5f14fc78da5bc3ae4effbdbeba031c8dc5cb50b"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/astra_calls.jsonl",
+    "bytes": 110172,
+    "sha256": "56d6a3b1bd84c61838b9e19f4a014da69b08c8645db54f6e9a41b2a77c736690"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/decisions.jsonl",
+    "bytes": 383077,
+    "sha256": "24e6947384cde73495b455f873a8f67f1e27d570448afe83ace30b4a713514fb"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/details/effective_config.json",
+    "bytes": 3110,
+    "sha256": "57796f930e1e156430c2e334785c42d529e60e148d178481278099df0765de99"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/episode.mp4",
+    "bytes": 1723633,
+    "sha256": "66fbfbf93e9c8dccfe32755c28573cb9a1783cc21c8b40b72da1e0d6cae195ff"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/execution_trace.jsonl",
+    "bytes": 245258,
+    "sha256": "76dba8219868a3b42fb46dc0f2d4ed31b37dcd70bdf472c3b7301dbd377db627"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/initial.png",
+    "bytes": 548681,
+    "sha256": "ee66aa8c2fb561ebe7a891af799f73c701a893990451b5e392bd66383d6e1214"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 12648,
+    "sha256": "b71de69a2f3c9dda6b95b0ea186a1c3275700f4a27a9ebca8229cd568d69349f"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/details/progress.json",
+    "bytes": 116,
+    "sha256": "47d5a1fcf1786cf51ea99f68383de0da214334024bdea0d01d03366747d07f37"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/details/reset_validation.json",
+    "bytes": 168,
+    "sha256": "1b992665788c3d6f4a08b3b1f4a52c19e91c14381528b704d048e196972690d8"
+  },
+  {
+    "destination": "episodes/RobotArena/scene54_revisit_10/repeat-04/result.json",
+    "bytes": 768,
+    "sha256": "d9fafff84872693c7f07ae2bd76b4927ad9897b3f66e67354b6b7e7883e08bbf"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/astra_calls.jsonl",
+    "bytes": 7189,
+    "sha256": "3bf48d71d9d780299e0e23ec5e851b0c117ab29da4657bbea89b9b0aa40b3fc7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/decisions.jsonl",
+    "bytes": 21709,
+    "sha256": "9ec1b861c7f102e645f0f7a81548ee3f812dcb2ded14768ed511c400dcff4124"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/details/effective_config.json",
+    "bytes": 2513,
+    "sha256": "97bad7867e5c47a4377c7d75047b1d7e0fb704ae7a22dc16b724ba62ad54bd9a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/episode.mp4",
+    "bytes": 169110,
+    "sha256": "e0b7155014824cbf048002116e2bb18e294af49775f0ac3d1edf63f7b466b82c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/execution_trace.jsonl",
+    "bytes": 31226,
+    "sha256": "ecf58b0fe3391199bdfab4b364a280255eba8fab21ea240f5c5ca09991ae9d7a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/initial.png",
+    "bytes": 332929,
+    "sha256": "80cdc1445f1f944e7db0d6ea67743f3cc4a849a84329a7aabf9b10f92b7b5dac"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 3147,
+    "sha256": "e7e9b827fd9e28bfe0b99807e8170dfc51453729409f194ac62a8845c7e69f8e"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/details/progress.json",
+    "bytes": 108,
+    "sha256": "4b01a9e9399b67668336e8bc45107f8ebd4af9ac101c22d82b106d62b16e7b68"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "d65303690d3448f7af312d29d868a793d48b0732428b93b82d330331c8831043"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-01/result.json",
+    "bytes": 700,
+    "sha256": "105aa25a4c93bc404111d579e715ad03dcefee7b47f47cea3871a2d015af8c0d"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/astra_calls.jsonl",
+    "bytes": 7221,
+    "sha256": "9d7b156cad52cb4dbb6b431a819b50cb068e2bc39297fec27aa82d9038773105"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/decisions.jsonl",
+    "bytes": 21627,
+    "sha256": "fb6b8a9e5f85048323b1f2d2ceea7bf31ad2261d0ae7bd901d51cfc424b667ff"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/details/effective_config.json",
+    "bytes": 2513,
+    "sha256": "3c8cbff30894c89e8e44158588b506a719a6dc234c575d34f2b37a4bce8e9291"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/episode.mp4",
+    "bytes": 162559,
+    "sha256": "7e1bf9d28d5d2c6f7998ba3f9b02892569b7ccaba0ee99f559ee05fa5a4c2fa9"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/execution_trace.jsonl",
+    "bytes": 31569,
+    "sha256": "ebcf70ad63d1d37eacb9db9822d063261ceb64463226b1337415f72f1192993b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/initial.png",
+    "bytes": 333022,
+    "sha256": "b0cfa1e8178690dff4b21744af3ec7925a6140e80766c0de84f18a898a57026e"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 3147,
+    "sha256": "46870d403dc8ecf0f21678395fbac34657c40b187ea9009aa336a58490aa2b20"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/details/progress.json",
+    "bytes": 106,
+    "sha256": "76e61510df4248d29e83bb679d2729654cdd1d54efe7efd427b99031fbd155b7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/details/reset_validation.json",
+    "bytes": 278,
+    "sha256": "80ea9eb5cc00f58ce2958c6cb44dbb11b19765972fdef22e00649550873efffe"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-02/result.json",
+    "bytes": 696,
+    "sha256": "979aee01bc35739b409697709a2f76755d32d116ff12a9aa90f278f64f0fc79e"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/astra_calls.jsonl",
+    "bytes": 15797,
+    "sha256": "3821ed93e69377d33450486305086ebf73bf1d413d80eaf7c1f6741ee6dcec9c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/decisions.jsonl",
+    "bytes": 48994,
+    "sha256": "e269ea157b3de121bc3bf1f3a09c4c159eba001b0075f70bb0d1bc3959b01a8c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/details/effective_config.json",
+    "bytes": 2513,
+    "sha256": "3eb9ff1895693b18cb7f892383090e2b11a5232f8b9f58c58d3436b3da7011c5"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/episode.mp4",
+    "bytes": 204539,
+    "sha256": "84f658a98f37c71b809e079081681113a2c5106fe32498f30b83180182080a57"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/execution_trace.jsonl",
+    "bytes": 44552,
+    "sha256": "6c182b822ab9f11dc0c8c7e0608e96419dc6d837bf7fe5d558286f4c3fe16ebd"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/initial.png",
+    "bytes": 333350,
+    "sha256": "8b994209db660c7ae43ced964279a61ee57fd215620a8784a18d06529c655f25"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 3147,
+    "sha256": "bd6732205d40da9958b80c95273fb0ae312db01e616d9bd84e5c8138147ee527"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/details/progress.json",
+    "bytes": 110,
+    "sha256": "471473b07095ef133ee14301c0aabfe710077be32eb4400ce7e1b91d0b586c1a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/details/reset_validation.json",
+    "bytes": 286,
+    "sha256": "40250f958d297b90b292af0c714f8321b92c136781214a7fad128c028b2fe5c7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-03/result.json",
+    "bytes": 699,
+    "sha256": "7c7e1bb26bef34ea6b478ab53d3dfa03c1102c4125e6abce6a4fc5c29bbf9f24"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/astra_calls.jsonl",
+    "bytes": 7147,
+    "sha256": "88a289f8006798b29d0badacd979adcada7086ee2b1a500be8f9c44a46df080a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/decisions.jsonl",
+    "bytes": 21519,
+    "sha256": "5c916b3a98de060e35131986b0269fd698a6e6a6e36c0782011aeb9234c01035"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/details/effective_config.json",
+    "bytes": 2513,
+    "sha256": "6f1d9335f8f2c6f8fc3e5823f49062111f33517a140216e186a68e29cacdca21"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/episode.mp4",
+    "bytes": 165830,
+    "sha256": "947aea2a188b4e05e66ed88cdf987c68a1d0888413cfc1b14333a3dd35e7c906"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/execution_trace.jsonl",
+    "bytes": 30305,
+    "sha256": "b0605b00594bd969b70c846be0276603d02f3eae08aa29c113bf27fc9699b08d"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/initial.png",
+    "bytes": 333258,
+    "sha256": "30c4fae5a81ee2952aa969a4fb0bc8f8d16e6a918b077fc212e66dafeb4e28c8"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 3147,
+    "sha256": "83f04e7cfac2979c55defa9d848404f8cda4a8d91c8a62be2d162747479bcb12"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/details/progress.json",
+    "bytes": 109,
+    "sha256": "db6ea3f8e7aa478fe175a0b8af8797f5e7ac721c72c3bcee8a4b30d15a69f224"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "7fda289b35abd44f898a882f02fc994cf9ed971ff13f7c11ae8f3dd5c07677f0"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_plate_1/repeat-04/result.json",
+    "bytes": 699,
+    "sha256": "8c865a5c7bf531266894925c394a9d1f14aac2ebbe62602ba83aae1c3801fd59"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/astra_calls.jsonl",
+    "bytes": 91424,
+    "sha256": "147c0364719177af966e6d5787b275719bf5993a3db45de5382ee6ba7a5dfe32"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/decisions.jsonl",
+    "bytes": 307854,
+    "sha256": "4e7c98d738025141af5f2322b4f4f05c9a6351e305679520a03d0883956d3e93"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/details/effective_config.json",
+    "bytes": 2629,
+    "sha256": "afbbfa69e86a59d40af1499d857354c09615bee62e7dde4086b8db93b0bd94f1"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/episode.mp4",
+    "bytes": 1502833,
+    "sha256": "c664ab7ec91c5f0fe3c1bdd271759c06afc0f6d5ba42a584ea26bd71b4ba500d"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/execution_trace.jsonl",
+    "bytes": 387080,
+    "sha256": "8dd3bc12f7be1191a82d85cd4dc7e558563e59deda273cd7964d2f761308ee58"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/initial.png",
+    "bytes": 332845,
+    "sha256": "5f05255642aeb133fbe761982ec824fd239dbd6510122b3a19b4d13c825cbb3e"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 9226,
+    "sha256": "e4257a458c39cf18f68b87a0b1e2c889227c44a62b36aa55839bd3da2a2157dc"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/details/progress.json",
+    "bytes": 110,
+    "sha256": "e061b05c83b965553e57040d08ad4f544e2e74f91a9a6ac5d8edddc9db86c7be"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "8967ecae00b730348cee34f1d369c24385b83412494738f4eefe4aea0963375d"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-01/result.json",
+    "bytes": 738,
+    "sha256": "40a9f57d8050391002c459ae830c6ed3e5e4c02ad7ab5262b3585cf56b31810b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/astra_calls.jsonl",
+    "bytes": 139984,
+    "sha256": "7b2f3fab912907e96de64d5c79f453735c32e35ffc4bb4115ea76d1eeef4f8df"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/decisions.jsonl",
+    "bytes": 454158,
+    "sha256": "0ac868bb79c5410fade50b08f94b87deaa7cf8150abb5255707523872e254455"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/effective_config.json",
+    "bytes": 2703,
+    "sha256": "921dc911a007b3fd6f2da320c140bb7dd817962402650ee8bd7026f5bcabcc71"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/episode.mp4",
+    "bytes": 1893560,
+    "sha256": "1026a0034487075016db0ed5e552266c3dc0be57c9c3f257695d99a9e60a2956"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/execution_trace.jsonl",
+    "bytes": 516318,
+    "sha256": "ac72470d56cb3905e2a13cf4104dd18fced6c39a3fb3e45e1bdfc53de33d0bff"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/initial.png",
+    "bytes": 333226,
+    "sha256": "dedcea69ac7f6d20fcff54cc683f0284395b664b0d24c47634a5647fdd72240a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 9226,
+    "sha256": "5052c30fbf54e43f4937bb0ec2af5cb939377fd47061b81446606b38b5f02686"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/progress.json",
+    "bytes": 112,
+    "sha256": "dff4ac3253210ad6277820a0922bc62d37150a439fbbda419d8e652d417543b7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "c03d3105bf8aa8b7e289117e3b4d414e22dae651bd3ecb8881fe8ac0220d8694"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/details/result.before-coordination-normalization.json",
+    "bytes": 1006,
+    "sha256": "fb2fdd353045accad2e2cd37d4769546bdfc6685a3923c6a260f29326ecc22e3"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-02/result.json",
+    "bytes": 1265,
+    "sha256": "d8736016e229676f56a3abb03db91730c0e9aca66b34d03f39fccb2ed22dc468"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/astra_calls.jsonl",
+    "bytes": 57440,
+    "sha256": "12db8a3f313556f97ffe7e69c8538739b9e286ec7b03ae44b1ef47410f40e0e8"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/decisions.jsonl",
+    "bytes": 178783,
+    "sha256": "e33f6338fa5e3593468c8889a15ed4513f7381e1258ebffbc6fb013af7414537"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/effective_config.json",
+    "bytes": 2703,
+    "sha256": "d99e8d94a367adadcfc3bb200f4fa02cef747133c9aba41285061c2662e89328"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/episode.mp4",
+    "bytes": 1237593,
+    "sha256": "cc3af1239f7da11614bd6635c8638a371e969cb18411f3346f70882782aca79c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/execution_trace.jsonl",
+    "bytes": 284458,
+    "sha256": "da8fb6d96156159d562c58b4dc6ac6f8e0b01e7a4b17501af50d7d4222ae037c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/initial.png",
+    "bytes": 333243,
+    "sha256": "df6038492c7ebe861c6d8266bd73e467c77ed583aeef7fd37970b5c2cbb6db46"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 9226,
+    "sha256": "a45e1867d70df4d034bdc343583eb14eb44843fe1292419f2fbfc0d676af4528"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/progress.json",
+    "bytes": 110,
+    "sha256": "d00280417bbd6b2854432afc67fb78dd54d7b00d21d3d6c7312e7d4e3487f1d1"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "1143bf1166e638e57964c268c097f86df16df8b805cfd76a7500b2ea51920d31"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/details/result.before-coordination-normalization.json",
+    "bytes": 1008,
+    "sha256": "1b88715679251d5e199cda3c226d27d808b86a291c925f23088bf55399a96c58"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-03/result.json",
+    "bytes": 1267,
+    "sha256": "b3f23c89701da44d158c84da91285806ee7fe0b9a28ea462085ae621f0127b04"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/astra_calls.jsonl",
+    "bytes": 89990,
+    "sha256": "f5139e695668a81100a1af6603ef491817184c867085bbe66dc8ebbf0271f38b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/decisions.jsonl",
+    "bytes": 289645,
+    "sha256": "c9530c726a85f1506b5fef9329871b83d45c0f893e728b1371656826e1a5c696"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/effective_config.json",
+    "bytes": 2703,
+    "sha256": "24d1c196ce1ed9452afd00eba0704d25b741c4c9958339f3bb978b51acfbe07b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/episode.mp4",
+    "bytes": 1273366,
+    "sha256": "1f6eaddd8fd9d788f61e048ea55ffcf5472abeb670582f96ee3bd1d8aa9f398b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/execution_trace.jsonl",
+    "bytes": 357586,
+    "sha256": "f0bcb463a17d3ae50d4ec29b4d2e08d223314ad79118570b74bb666da2f0d9e4"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/initial.png",
+    "bytes": 333041,
+    "sha256": "9c9a1c6828b49739ded7798fc6cc7191fa347e359463d450ca5b1f92eb3baaed"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 9226,
+    "sha256": "dfea321c996b67555084a9237a375d4532fb62ed4e3ed8354e687c71cd39b938"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/progress.json",
+    "bytes": 111,
+    "sha256": "c111eaac84fe77330ba3ae36698ab06e7fb17cfae4d12c978a033243a9dccd09"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/reset_validation.json",
+    "bytes": 278,
+    "sha256": "14800af5018f759736fb3158f2d880bb57e9c7e90daf776093a4509ec8cbcf18"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/details/result.before-coordination-normalization.json",
+    "bytes": 1008,
+    "sha256": "aa9c2f159c991e140777397a047dc328d8f9543861dfc15ec4d317cb082021c7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_route_5/repeat-04/result.json",
+    "bytes": 1267,
+    "sha256": "4cbb620d53f7128a7907d38325e95e911c66f042c2c60bdea0f97ac3230730ef"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/astra_calls.jsonl",
+    "bytes": 375400,
+    "sha256": "d23fcf7a13deda0281016cea1d02fe1807dc9442e85ec32575a6120a14432061"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/decisions.jsonl",
+    "bytes": 1377407,
+    "sha256": "275cdc34ac6feddb0b70ddfbb8220b9cb61abf76aec36b9edb7571135452bdc9"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/details/effective_config.json",
+    "bytes": 2879,
+    "sha256": "57358a5832cc75dfee60b19ab100dcdfb6b7ef764ff6c2cd84a69ad3058ef76a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/episode.mp4",
+    "bytes": 3211828,
+    "sha256": "5ea265e83c973e03e1498990d09ec3b2cf64428b2156f4073c388f11bab45bc5"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/execution_trace.jsonl",
+    "bytes": 1226903,
+    "sha256": "a8a53b858eab81ff7c770613c469d170c5a1b125f17228189de2cb1e77b630c4"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/initial.png",
+    "bytes": 336308,
+    "sha256": "5f8ba964fcc6b3e7da8c37bb8cfe50e6cbe4125aed79db39bc1748d4cd7a0302"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/details/initial_state_evaluator_only.json",
+    "bytes": 15509,
+    "sha256": "8cd03de771ec837c5f27c6bc44dc121033af3389eeed97e323be83b4eeeef725"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/details/progress.json",
+    "bytes": 118,
+    "sha256": "3e176271638c96b47d71774a214925ffe98bc08515e0a6df7361e26884df245d"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/details/reset_validation.json",
+    "bytes": 284,
+    "sha256": "eb2c5f9616f43090960e6c51058cca818d69a875f0691ca1e047c1ef789c439b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-01/result.json",
+    "bytes": 840,
+    "sha256": "a3539750161504060d20f38636774bb43dc6583c591394eeca09541d44f4227a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/astra_calls.jsonl",
+    "bytes": 251542,
+    "sha256": "3aef1bd98fce8bcc5bc1b82e169be92bd14f7e4e8c956f6dbe0e2997b58bdc8a"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/decisions.jsonl",
+    "bytes": 854048,
+    "sha256": "8072dc96be05b5a15e87b64a5f85fe321fa8309fbe395927a8ff2b304e722203"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/effective_config.json",
+    "bytes": 2953,
+    "sha256": "a29f5ddc1426e9165364635018ad35510ac4d183587ad778ed9972131841de7b"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/episode.mp4",
+    "bytes": 3176740,
+    "sha256": "6b5695477fc6c982c3bf866bad9baf5e78c6353ad45fbf4bd9a2fa6b21311374"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/execution_trace.jsonl",
+    "bytes": 993447,
+    "sha256": "2a8b9445ddac0b1ce6c9afa64b1d5c59f737704de2eb9e6bbcbbfbdcbbd8cc1c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/initial.png",
+    "bytes": 322927,
+    "sha256": "26b6157619e9fbddebf2f726c9b7df769ca3347fa45a146385fbb123ab2d55db"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/initial_state_evaluator_only.json",
+    "bytes": 15509,
+    "sha256": "72ee1cdf11287801d595cddba00e482005bd3cc9b8be86a2ae062bf28c92e90e"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/progress.json",
+    "bytes": 119,
+    "sha256": "1abd42709ec080cb3084f0ae30348d8c619cce31e701353d123e6b59a452a3d7"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/reset_validation.json",
+    "bytes": 286,
+    "sha256": "04f8a437ba2a746f8cdf6208ed5c79661ceb9888bec75904c37688c5e9685a5f"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/details/result.before-coordination-normalization.json",
+    "bytes": 1083,
+    "sha256": "3cff2cdbbc71915afcf7dcd8e4e6deb9905d6f154e1b7a51dceca6f77f059713"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-02/result.json",
+    "bytes": 1342,
+    "sha256": "834e1a95d03fe1497f14af1b0e8bd59ffdaa46b8384c9fdeb03e4c4e05cb92ef"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/astra_calls.jsonl",
+    "bytes": 393466,
+    "sha256": "fbb4ca72c21840c46a4ffd9455baae4292c3537e52a5641347988b16b445d937"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/decisions.jsonl",
+    "bytes": 1355797,
+    "sha256": "4350e64c613c25c2fda99e760bf9fb68fdd30fe3cece2cc8e719ad848bff3876"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/effective_config.json",
+    "bytes": 2953,
+    "sha256": "84cbbb3484a8c49fd0c47953de3b2d904c1c2e63b55bb7d5518b7cc60997d737"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/episode.mp4",
+    "bytes": 3477775,
+    "sha256": "f5010a1cfce6f26dbee3633f0092bebb3e278b470c236bd5bf27ab8319144f7c"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/execution_trace.jsonl",
+    "bytes": 1255198,
+    "sha256": "8686a069506892113f3354f95e43e858ba21e4b697d7f166aa484612b69cfaba"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/initial.png",
+    "bytes": 322895,
+    "sha256": "5bdc0f481ebe7990e0ce5bf0809f4f8bb7c25b59908beab8ce26958cd65ace5f"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/initial_state_evaluator_only.json",
+    "bytes": 15509,
+    "sha256": "c8eb083265510d840c3b343b464aad7bead21d5805c1c0323291eab80c4ede20"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/progress.json",
+    "bytes": 118,
+    "sha256": "257f516fc2d9d125624bb8e3bd850fe6928ea1faecb32880547c08b4fafd5e53"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "cd8df0f30bcdfa8580c5fbb2e2d06a4184dd1ceaa0e4078cb33936198751e474"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/details/result.before-coordination-normalization.json",
+    "bytes": 1100,
+    "sha256": "9d6ed4e32f8cbdb75d548f3c602e9d8473d4380e3477f30af7bd720600c94fd9"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-03/result.json",
+    "bytes": 1359,
+    "sha256": "ce0fd6746a6db407e50f7cf7071e8d1c9bc539ab279e3aa205caac33749c7ebe"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/astra_calls.jsonl",
+    "bytes": 393315,
+    "sha256": "766f235400690d993596ad07b89b600beaa140ad4a9a505e753a11d269434e1f"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/decisions.jsonl",
+    "bytes": 1306015,
+    "sha256": "9e583e6ee5a038a85922e646891eef27cd94c197203317cc8ad339136d72117f"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/effective_config.json",
+    "bytes": 2953,
+    "sha256": "930fea2bd5c328cf9596e1bc2eacc60b7fd9faadda637cfc937be6113df71390"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/episode.lock",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/episode.mp4",
+    "bytes": 2903432,
+    "sha256": "b8b1056a9be571425a96ccebf25d98c8b21295fd9104fa44b5c77a3faf9b5879"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/execution_trace.jsonl",
+    "bytes": 1227726,
+    "sha256": "3d23cddf47c86b6437275e93fecc4fa23ef3e52cb2d9746612d83b58e160e321"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/initial.png",
+    "bytes": 336501,
+    "sha256": "03b28a6f341b6c38cb4171be4ca8d86113d052332926a82e8cc1404216ee4324"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/initial_state_evaluator_only.json",
+    "bytes": 15509,
+    "sha256": "e8c3f49d6603a784675dccc21c9bffdf9b18006c03a0a987a64416797787f236"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/original_geometry_validation.json",
+    "bytes": 72,
+    "sha256": "33285ec44bf1db4cff44d09e2a57807667b933f955b13ed3257936e9b9435740"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/progress.json",
+    "bytes": 118,
+    "sha256": "4d63e06bc06abeb814595c8fb957185cb1b45f6f06677a286f70360e2852f8d5"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/reset_validation.json",
+    "bytes": 285,
+    "sha256": "02b251dd40f187b88743cbcd03f13d7dea772ce5b04c7501237e144886056482"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/details/result.before-coordination-normalization.json",
+    "bytes": 1102,
+    "sha256": "1036b0fe16736d485e783ed52c46fe92189cfa00ef489a2353c35c0e2b906847"
+  },
+  {
+    "destination": "episodes/RoboLab/comp_ordered_bin_10/repeat-04/result.json",
+    "bytes": 1361,
+    "sha256": "f0aecfa7f7722f9bb46eb065114262debe3991f3af489a22368916a2ab6d6d4a"
+  },
+  {
+    "destination": "reports/REPORT.md",
+    "bytes": 3307,
+    "sha256": "d244ff5b456a34c41e39131e1a090f353022d0f0e2ff6aedc4512bf2a04df361"
+  },
+  {
+    "destination": "reports/results.csv",
+    "bytes": 9564,
+    "sha256": "d23265f10996833f4b68d39b98c55725e082527e66978ed2e87e37089876ede6"
+  },
+  {
+    "destination": "reports/summary.json",
+    "bytes": 52762,
+    "sha256": "4ce96460a618a4b1a90fb6c7b17d6972f53dee39803a4c892c34c429ada449f2"
+  },
+  {
+    "destination": "reports/audit.json",
+    "bytes": 48797,
+    "sha256": "f31e536a7230b88c9d89e99e7af02a92cd3d02c1a073fdbd211c2a0fdc514ae1"
+  },
+  {
+    "destination": "reports/completion.json",
+    "bytes": 1163,
+    "sha256": "c66ed49f6cae244fa74b5617ac97326a7bd3d45e412403a66fcfc66f1df1f9d0"
+  },
+  {
+    "destination": "reports/material-repair-validation.json",
+    "bytes": 6445,
+    "sha256": "04f3f2022abe1849ffc4be4c561cac7c349a41553a0e0cc10edcee53531805ef"
+  },
+  {
+    "destination": "reports/transport-recovery-validation.json",
+    "bytes": 3133,
+    "sha256": "3b98b75d5c0dade7d3906f85dac7df0bf7d9173f0fe6eeea1a3c4c630477eceb"
+  },
+  {
+    "destination": "reports/transport-recovery-review.json",
+    "bytes": 15055,
+    "sha256": "b9bff8d3dcda1447e4fd0f58422208620485dc2a15b8c330764ec8604cbdbdf6"
+  },
+  {
+    "destination": "reports/repair-provenance.json",
+    "bytes": 1101,
+    "sha256": "9f67bff37fe2c758958483eef4d90dec3c15bb5a1859c462732c54311d763fde"
+  },
+  {
+    "destination": "reports/bridge-transition.json",
+    "bytes": 808,
+    "sha256": "c36b45259bd795abecb7f2cdd2c2b6756bdf5938f1a2d67523d3806b81facd66"
+  },
+  {
+    "destination": "reports/finalization.json",
+    "bytes": 3166,
+    "sha256": "dbbd8acb4c22a801d50e7866f972280841589ee0a1f975c443a4ea2acaa7a37e"
+  },
+  {
+    "destination": "provenance/original-run-registry.json",
+    "bytes": 18668,
+    "sha256": "aa153bf018b4a72b7092da5bd225bb254417088bc67659bdd971b2e7bf258e2a"
+  },
+  {
+    "destination": "provenance/frozen-experiment-manifest.json",
+    "bytes": 18659,
+    "sha256": "914780e2e6732ccb25c4cfff45def22c3e502dcea3b016ba003fddffa609e133"
+  }
+]

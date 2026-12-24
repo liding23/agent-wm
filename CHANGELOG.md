@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-24 — Repository sync
+
+- Imported the audited B/C/D follow-up metrics, baseline archive hashes and selected historical scripts from A800. The B/C/D follow-up was paused after 12 of 27 planned runs.
+- Added the local Claude helper and its gateway documentation.
+
 ## 2026-11-30 — A800 migration
 
 - Moved the experiment workspace and original evidence to a800-tr1. Recorded the stop state and preserved the project-owned experiment tooling. See [storage notes](docs/STORAGE.md).

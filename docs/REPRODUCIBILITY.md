@@ -4,13 +4,13 @@
 
 `python3 scripts/summarize_results.py` validates the committed compact episode table and recomputes task/environment/overall success counts.
 
-`python3 scripts/verify_artifacts.py ARTIFACT_ROOT` verifies the 36 original result.json files against committed SHA-256 values. It requires access to the final external artifact collection. It does not verify all 397 archive files; use the original provenance/file-checksums.json for that full audit.
+`python3 scripts/verify_artifacts.py ARTIFACT_ROOT` verifies the 36 original result.json files against committed SHA-256 values. It requires access to the final external artifact collection. It does not verify all 397 archive files; use the [archived checksum list](../experiments/astra-baseline36/file-checksums.json) for that full audit.
 
 This snapshot does not include a portable agent launcher, a complete runtime export, or model weights. It cannot yet reproduce a closed-loop evaluation from a fresh machine.
 
 ## Existing server runtime
 
-Project root: `/nvme01/dingli/agent-wm`. The existing deployment README and effective episode configs are the operational references. Runtime scripts may write outputs; inspect them before rerunning archived experiments.
+The historical deployment root was `/nvme01/dingli/agent-wm`. The archive is on [A800](STORAGE.md). The deployment README and effective episode configs describe the original runtime. Runtime scripts may write outputs; inspect them before rerunning archived experiments.
 
 | Component | Recorded environment | PyTorch / CUDA |
 |---|---|---|
